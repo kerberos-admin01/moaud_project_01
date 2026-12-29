@@ -1,0 +1,6 @@
+DESKORA | Boutique de démonstration
+Décompressez le dossier et ouvrez index.html dans un navigateur récent. Aucun framework, paquet ou compte requis. Pour un hébergement statique, déposez le contenu de ce dossier à la racine du site avec HTTPS. Aucun fichier .env requis.
+
+catalog.js contient les 27 produits dans l’ordre des images 0.webp à 26.webp, les packs et les styles. Remplacez les images par les photos validées au même format. hero.webp est la bannière. Les prix sont des exemples et les images sont générées. Les favoris, le panier, les photos ajoutées depuis Gestion locale et les commandes test ne sont enregistrés que dans le navigateur et dépendent du quota local. Pour une modification permanente, mettez à jour les fichiers et republiez. Ne saisissez pas de données personnelles pendant les essais.
+
+Avant la vente réelle, validez les visuels, variantes, tarifs et stocks. Complétez les coordonnées, conditions et modalités de retour. Remplacez la gestion locale et la simulation dans app.js par un service de commandes avec base de données et authentification administrateur, vérification serveur des prix et stocks, transporteur et frais par ville. Configurez les paiements avec un prestataire marchand agréé, en conservant les clés côté serveur. Testez les commandes, les refus et les remboursements avant ouverture.

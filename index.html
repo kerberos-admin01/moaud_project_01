@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DESKORA — Ton bureau. Ton style.</title><link rel="stylesheet" href="style.css"><script defer src="catalog.js"></script><script defer src="app.js"></script></head>
+<body>
+<header><div class="wrap head">
+<a href="#home" class="logo"><svg viewBox="0 0 44 36"><path fill="#ff600c" d="M7 1h18a17 17 0 0 1 0 34H1l5-21h10l-3 12h12a8 8 0 0 0 0-16H5Z"/></svg>DESKORA</a>
+<form id="search"><input id="query" type="search" placeholder="Rechercher un produit, une catégorie…" aria-label="Recherche"><button aria-label="Rechercher" data-icon="search"></button></form>
+<button data-act="likes" data-icon="heart" aria-label="Favoris"><span>Favoris</span></button>
+<button data-act="cart" data-icon="bag" aria-label="Panier"><span>Panier</span><b id="count">0</b></button>
+</div>
+<nav><div class="wrap"><button data-act="menu" data-icon="grid">Catégories</button><a href="#shop">Tous les produits</a><a href="#new">Nouveautés</a><a href="#packs">Packs DESKORA</a><a class="accent" href="#setup" data-icon="sliders">Créer mon setup</a></div></nav></header>
+<main id="main"></main>
+<footer><div class="wrap"><strong>DESKORA</strong><a href="#about">À propos</a><a href="#faq">Livraison & retours</a><a href="#contact">Contact</a><a href="#legal">Mentions légales</a><a href="#manage">Gestion locale</a></div></footer>
+<dialog id="panel"></dialog><div role="status" id="toast"></div></body></html>
